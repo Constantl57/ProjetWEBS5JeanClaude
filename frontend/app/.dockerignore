@@ -1,0 +1,5 @@
+node_modules
+dist
+.git
+# L'URL de l'API est fournie en argument de build (VITE_API_URL), pas par .env.
+.env
